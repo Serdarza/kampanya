@@ -484,6 +484,20 @@
       "end": null,
       "firstSeen": "2026-11-09"
     },
+    "id:auto-8dee545b8d3f": {
+      "source": "emniyet-sendikasi-anlasmalar",
+      "fingerprint": "0eec072857a2053e",
+      "start": null,
+      "end": null,
+      "firstSeen": "2026-12-08"
+    },
+    "id:auto-90636f0d8670": {
+      "source": "egitimgucusen-kurumsal-anlasmalar",
+      "fingerprint": "4d0615e43caaa408",
+      "start": null,
+      "end": null,
+      "firstSeen": "2026-12-08"
+    },
     "id:auto-90b6d9d410df": {
       "source": "meb-ogretmeniz",
       "fingerprint": "0d34fc1772f340e7",
@@ -913,7 +927,7 @@
     },
     "id:auto-fb54d1a42a43": {
       "source": "egitimgucusen-kurumsal-anlasmalar",
-      "fingerprint": "534fe45c21264b76",
+      "fingerprint": "003075fe15799621",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
