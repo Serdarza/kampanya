@@ -1,6 +1,20 @@
 {
   "kampanyalar": [
     {
+      "id": "manual-uskudar-valide-sultan",
+      "baslik": "ÜCRETSİZ Boğaz Turu – Üsküdar Belediyesi Valide Sultan Gemisi",
+      "kurum": "Üsküdar Belediyesi",
+      "aciklama": "Üsküdar Belediyesi'nin Valide Sultan Gemisi ile İstanbul Boğazı'nı ücretsiz gezebilirsiniz.\n\n🚢 Neler var?\n• Üsküdar'dan kalkan rehber anlatımlı Boğaz turu\n• Yaklaşık 1,5 saat\n• Genellikle çay-simit ikramı\n\n📝 Nasıl katılırım?\n1) gemirezervasyon.uskudar.bel.tr adresine girin\n2) Uygun seansı seçin\n3) Her yolcu için T.C. kimlik no, doğum tarihi ve iletişim bilgilerini girin (bebekler dahil herkes kayıtlı olmalı)\n4) Kalkıştan 30 dakika önce iskelede olun\n\nℹ️ Rezervasyonsuz katılım yoktur, kontenjan sınırlıdır. Seanslar dönemsel olarak açılır; güncel seans ve saatleri rezervasyon sayfasından veya telefonla kontrol edin.\n\n📞 Üsküdar Belediyesi: 444 0 875",
+      "link": "https://gemirezervasyon.uskudar.bel.tr/WebKayit/Kayit.aspx",
+      "tarih": "2026-12-10T23:59:59Z",
+      "etiketler": [
+        "İstanbul",
+        "Ücretsiz",
+        "Boğaz",
+        "Gezi"
+      ]
+    },
+    {
       "id": "manual-abb-sifa-termal",
       "baslik": "ÜCRETSİZ Termal Tatil – ABB Kızılcahamam Şifa Termal (Yaşlı, Engelli, Şehit Yakını ve Gaziler)",
       "kurum": "Ankara Büyükşehir Belediyesi",
