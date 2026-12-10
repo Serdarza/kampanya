@@ -1,6 +1,28 @@
 {
   "kampanyalar": [
     {
+      "id": "auto-853531d3e087",
+      "baslik": "Eğitim Gücü Sen Üyelerine Özel Mayagöz İle İndirim Anlaşması",
+      "kurum": "Eğitim Gücü Sen",
+      "aciklama": "Eğitim ve Bilim Gücü Dayanışma Sendikası ile Özel MAYAGÖZ Tıp Merkezi arasında gerçekleştirilen kurumsal protokol kapsamında üyelerimiz, çalışanlarımız ve birinci derece yakınları (anne, baba, eş, çocuk ve kardeş) sağlık hizmetlerinden özel avantajlarla yararlanabilecek. Protokol kapsamında: İndirim oranları ve detaylı ücret bilgisi için Özel MAYAGÖZ Tıp Merkezi çağrı merkeziyle iletişime geçebilirsiniz. Başvurular sırasında T.C. Kimlik Belgesi ile sendika/kurum kimlik kartının ibraz edilmesi zorunludur. Üyelerimizin ve yakınlarının sağlık hizmetlerine daha avantajlı koşullarda erişimini destekleyen bu protokolün tüm üyelerimize hayırlı olmasını dileriz.",
+      "link": "https://egitimgucusen.org.tr/bizden-haberler/egitim-gucu-sen-uyelerine-ozel-mayagoz-ile-indirim-anlasmasi/",
+      "tarih": "2026-12-10T00:00:00Z",
+      "etiketler": [
+        "Öğretmen"
+      ]
+    },
+    {
+      "id": "auto-fd8877b07c48",
+      "baslik": "Eğitim Gücü Sen Üyelerine Özel Dünyagöz İle İndirim Anlaşması",
+      "kurum": "Eğitim Gücü Sen",
+      "aciklama": "İmzalanan bu protokol kapsamında sendika üyelerimiz ve birinci derece yakınları. İndirimlerden yararlanmak için başvuru sırasında T.C. Kimlik Numarasının yer aldığı kimlik belgesi ile sendika veya kurum kimlik belgesinin ibraz edilmesi gerekmektedir. Anlaşma; İstanbul (Etiler, Ataköy, Altunizade, Ataşehir, Bağcılar, Beylikdüzü, Pendik, Suadiye), Ankara (Tunus, Sincan), İzmir, Adana, Antalya, Bursa, Gaziantep, İzmit, Konya, Sakarya, Samsun ve Çorlu şubelerinde geçerlidir. Protokol kapsamı, kapsam dışı işlemler ve indirim detayları hakkında bilgi almak için:",
+      "link": "https://egitimgucusen.org.tr/bizden-haberler/egitim-gucu-sen-uyelerine-ozel-dunyagoz-ile-indirim-anlasmasi/",
+      "tarih": "2026-12-10T00:00:00Z",
+      "etiketler": [
+        "Öğretmen"
+      ]
+    },
+    {
       "id": "manual-uskudar-valide-sultan",
       "baslik": "ÜCRETSİZ Boğaz Turu – Üsküdar Belediyesi Valide Sultan Gemisi",
       "kurum": "Üsküdar Belediyesi",
@@ -43,7 +65,7 @@
       "id": "auto-90636f0d8670",
       "baslik": "Özel Koru Hastaneleri İle İndirim Protokolü İmzaladık! – Eğitim Gücü Sen Üyelerine Özel",
       "kurum": "Eğitim Gücü Sen",
-      "aciklama": "Eğitim ve Bilim Gücü Dayanışma Sendikası olarak üyelerimizin ve ailelerinin sağlık hizmetlerine daha avantajlı koşullarla erişebilmesi amacıyla Erer Sağlık ve Eğitim Kurumları İşletmeciliği A.Ş. (Özel Koru Hastaneleri) ile yeni bir indirim protokolü imzaladık. İmzalanan bu protokol kapsamında sendika üyelerimiz ve birinci derece yakınları, güncel ücret tarifeleri üzerinden Özel Koru Ankara Hastanesi’nde (Çukurambar) ayakta tedavilerde %20, yatarak tedavilerde %10; Özel Koru Sincan Hastanesi ve Özel Koru Kavaklıdere Hastanesi’nde ayakta tedavilerde %15, yatarak tedavilerde %10; Bolu Koru Otel’de ise konaklama ücretlerinde %20 indirim imkanından faydalanabilecektir.",
+      "aciklama": "Eğitim ve Bilim Gücü Dayanışma Sendikası olarak üyelerimizin ve ailelerinin sağlık hizmetlerine daha avantajlı koşullarla erişebilmesi amacıyla Erer Sağlık ve Eğitim Kurumları İşletmeciliği A.Ş. (Özel Koru Hastaneleri) ile yeni bir protokol imzaladık. İmzalanan bu protokol kapsamında sendika üyelerimiz ve birinci derece yakınları, Özel Koru Ankara Hastanesi (Çukurambar), Özel Koru Sincan Hastanesi, Özel Koru Kavaklıdere Hastanesi ile Bolu Koru Otel’in konaklama hizmetlerinden kurumsal protokol avantajları doğrultusunda faydalanabilecektir. Hastanelerin kadrolu hekimlerinden alınacak sağlık hizmetlerinde geçerli olan bu avantajlardan yararlanmak için başvuru sırasında T.C.",
       "link": "https://egitimgucusen.org.tr/bizden-haberler/ozel-koru-hastaneleri-ile-indirim-protokolu-imzaladik/",
       "tarih": "2026-12-08T00:00:00Z",
       "etiketler": [
@@ -173,7 +195,8 @@
       "link": "https://hurriyetciegitimsen.org.tr/konfederasyonumuz-ile-oz-ata-optik-arasinda-uyelere-ozel-indirim-anlasmasi-imzalanmistir/",
       "tarih": "2026-11-09T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
@@ -628,7 +651,7 @@
       "id": "auto-fb54d1a42a43",
       "baslik": "Eğitim Gücü Sen Üyelerine Digiturk’ten Özel İndirim Fırsatı!",
       "kurum": "Eğitim Gücü Sen",
-      "aciklama": "Özel Koru Hastaneleri İle İndirim Protokolü İmzaladık! Eğitim Gücü-Sen Üyelerine Özel Bi Optik Lens İndirim Protokolü İmzalandı. Eğitim Gücü-Sen Üyelerine Özel A Life Sağlık Grubu İndirim Anlaşması. Eğitim Gücü Sen Üyelerine Ve Yakınlarına YDS Academy’de %25 İndirim! Eğitim Gücü-Sen Üyelerine Özel Medical Park Hastanelerinde Check-Up İndirim Anlaşması. EGS Mısır Turu Başvuruları Başladı! Eğitim Gücü Sen Üyelerine Linda Resort Hotel'de Özel Yaz Tatili Fırsatı ! Eğitim Gücü Sen Üyelerine Corendon Ve Grand Park Lara Otellerinde Ayrıcalıklı Tatil İndirimi! Öğretmenler Gezi Kulübü ile Üyelerimize Özel İndirim Anlaşması İmzaladık.",
+      "aciklama": "Eğitim Gücü Sen Üyelerine Özel Dünyagöz İle İndirim Anlaşması. Eğitim Gücü Sen Üyelerine Özel Mayagöz İle İndirim Anlaşması. Özel Koru Hastaneleri İle İndirim Protokolü İmzaladık! Eğitim Gücü-Sen Üyelerine Özel Bi Optik Lens İndirim Protokolü İmzalandı. Eğitim Gücü-Sen Üyelerine Özel A Life Sağlık Grubu İndirim Anlaşması. Eğitim Gücü Sen Üyelerine Ve Yakınlarına YDS Academy’de %25 İndirim! Eğitim Gücü-Sen Üyelerine Özel Medical Park Hastanelerinde Check-Up İndirim Anlaşması. EGS Mısır Turu Başvuruları Başladı! Eğitim Gücü Sen Üyelerine Linda Resort Hotel'de Özel Yaz Tatili Fırsatı ! Eğitim Gücü Sen Üyelerine Corendon Ve Grand Park Lara Otellerinde Ayrıcalıklı Tatil İndirimi!",
       "link": "https://egitimgucusen.org.tr/bizden-haberler/egitim-gucu-sen-uyelerine-digiturkten-ozel-indirim-firsati/",
       "tarih": "2026-09-27T00:00:00Z",
       "etiketler": [
@@ -771,55 +794,60 @@
       "id": "auto-3445e6da6aa0",
       "baslik": "HÜR-SEN Üyelerine Özel D-Smart Ayrıcalıkları",
       "kurum": "Hürriyetçi Eğitim-Sen",
-      "aciklama": "Bu kapsamda, Vaycard Teknoloji aracılığıyla gerçekleştirilen anlaşma doğrultusunda HÜR-SEN üyelerine özel D-Smart TV ve internet paketleri avantajlı koşullarla sunulmaktadır. Zengin içerik seçenekleriyle TV keyfi sunan Mega Paket kapsamında, D-Smart GO erişimi kampanya dahilinde hediye edilmektedir. Söz konusu kampanyalar, yalnızca HÜR-SEN üyelerine özel şartlar çerçevesinde geçerlidir. Detaylı bilgi ve başvuru süreci için kampanya sayfaları: PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR. VALİLİKLERİN OLUMSUZ HAVA KOŞULLARINDA ALDIĞI TATİL KARARLARI RAM’LARI DA KAPSAYACAK ŞEKİLDE STANDARTLAŞTIRILMALIDIR.",
+      "aciklama": "Bu kapsamda, Vaycard Teknoloji aracılığıyla gerçekleştirilen anlaşma doğrultusunda HÜR-SEN üyelerine özel D-Smart TV ve internet paketleri avantajlı koşullarla sunulmaktadır. Zengin içerik seçenekleriyle TV keyfi sunan Mega Paket kapsamında, D-Smart GO erişimi kampanya dahilinde hediye edilmektedir. Söz konusu kampanyalar, yalnızca HÜR-SEN üyelerine özel şartlar çerçevesinde geçerlidir. Detaylı bilgi ve başvuru süreci için kampanya sayfaları: EĞİTİM-ÖĞRETİM TAZMİNATI TÜM EĞİTİM ÇALIŞANLARINA VERİLMELİDİR. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR.",
       "link": "https://hurriyetciegitimsen.org.tr/hur-sen-uyelerine-ozel-d-smart-ayricaliklari/",
       "tarih": "2026-02-24T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
       "id": "auto-f6e0392cbdb5",
       "baslik": "Konfederasyonumuz İle Osmaniye Özel Sevgi Hastanesi Arasında %20 İndirim Anlaşması – Hürriyetçi Eğitim-Sen Üyelerine Özel",
       "kurum": "Hürriyetçi Eğitim-Sen",
-      "aciklama": "Osmaniye – Özel Sevgi Hastanesi ile Hür Sen Konfederasyonumuzun üyelerini kapsayan %20 indirim anlaşması imzalanmıştır. Anlaşmamız bir yıllık süreyi (31.12.2026 ) kapsamaktadır. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR. VALİLİKLERİN OLUMSUZ HAVA KOŞULLARINDA ALDIĞI TATİL KARARLARI RAM’LARI DA KAPSAYACAK ŞEKİLDE STANDARTLAŞTIRILMALIDIR.",
+      "aciklama": "Osmaniye – Özel Sevgi Hastanesi ile Hür Sen Konfederasyonumuzun üyelerini kapsayan %20 indirim anlaşması imzalanmıştır. Anlaşmamız bir yıllık süreyi (31.12.2026 ) kapsamaktadır. EĞİTİM-ÖĞRETİM TAZMİNATI TÜM EĞİTİM ÇALIŞANLARINA VERİLMELİDİR. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR. VALİLİKLERİN OLUMSUZ HAVA KOŞULLARINDA ALDIĞI TATİL KARARLARI RAM’LARI DA KAPSAYACAK ŞEKİLDE STANDARTLAŞTIRILMALIDIR.",
       "link": "https://hurriyetciegitimsen.org.tr/konfederasyonumuz-ile-osmaniye-ozel-sevgi-hastanesi-arasinda-%20-indirim-anlasmasi/",
       "tarih": "2026-03-27T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
       "id": "auto-a49c7aab0840",
       "baslik": "Özel İntergen Genetik Hastalıklar Değerlendirme Merkezi ile Protokol İmzaladık: %25'e Varan İndirim – Hürriyetçi Eğitim-Sen Üyelerine Özel",
       "kurum": "Hürriyetçi Eğitim-Sen",
-      "aciklama": "Sendikamız ile Özel İntergen Genetik Hastalıklar Değerlendirme Merkezi arasında protokol imzalanmıştır. Protokol kapsamında genetik testlerde %15 indirim uygulanacaktır. Özel İntergen Genetik Hastalıklar Değerlendirme Merkezi, 1999 yılında Prof. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR. VALİLİKLERİN OLUMSUZ HAVA KOŞULLARINDA ALDIĞI TATİL KARARLARI RAM’LARI DA KAPSAYACAK ŞEKİLDE STANDARTLAŞTIRILMALIDIR.",
+      "aciklama": "Sendikamız ile Özel İntergen Genetik Hastalıklar Değerlendirme Merkezi arasında protokol imzalanmıştır. Protokol kapsamında genetik testlerde %15 indirim uygulanacaktır. Özel İntergen Genetik Hastalıklar Değerlendirme Merkezi, 1999 yılında Prof. EĞİTİM-ÖĞRETİM TAZMİNATI TÜM EĞİTİM ÇALIŞANLARINA VERİLMELİDİR. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR. VALİLİKLERİN OLUMSUZ HAVA KOŞULLARINDA ALDIĞI TATİL KARARLARI RAM’LARI DA KAPSAYACAK ŞEKİLDE STANDARTLAŞTIRILMALIDIR.",
       "link": "https://hurriyetciegitimsen.org.tr/ozel-intergen-genetik-hastaliklar-degerlendirme-merkezi-ile-protokol-imzaladik/",
       "tarih": "2026-06-16T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
       "id": "auto-97c10a2da593",
       "baslik": "Hür Sen Üyelerine Gürkent Hotel’de Özel İndirim!",
       "kurum": "Hürriyetçi Eğitim-Sen",
-      "aciklama": "Konfederasyonumuz, üyelerimize ve ailelerine ekonomik avantaj sağlamak amacıyla Ankara’daki Gürkent Hotel ile özel konaklama anlaşması gerçekleştirdi. Anlaşma kapsamında kahvaltı ve KDV dâhil olmak üzere tek kişilik standart oda gecelik 2.000 TL, çift kişilik standart oda ise gecelik 3.000 TL olarak uygulanacak. Özel fiyatlar 1 Temmuz 2026–31 Aralık 2026 tarihleri arasında geçerli olacak. Böylece Hür Sen’e bağlı sendikaların üyeleri ve birinci derece yakınları, Ankara seyahatlerinde yıl sonuna kadar avantajlı fiyatlarla konaklama imkânından yararlanabilecek. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR. Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+      "aciklama": "Konfederasyonumuz, üyelerimize ve ailelerine ekonomik avantaj sağlamak amacıyla Ankara’daki Gürkent Hotel ile özel konaklama anlaşması gerçekleştirdi. Anlaşma kapsamında kahvaltı ve KDV dâhil olmak üzere tek kişilik standart oda gecelik 2.000 TL, çift kişilik standart oda ise gecelik 3.000 TL olarak uygulanacak. Özel fiyatlar 1 Temmuz 2026–31 Aralık 2026 tarihleri arasında geçerli olacak. Böylece Hür Sen’e bağlı sendikaların üyeleri ve birinci derece yakınları, Ankara seyahatlerinde yıl sonuna kadar avantajlı fiyatlarla konaklama imkânından yararlanabilecek. EĞİTİM-ÖĞRETİM TAZMİNATI TÜM EĞİTİM ÇALIŞANLARINA VERİLMELİDİR. Kampanya 31.12.2026 tarihine kadar geçerlidir.",
       "link": "https://hurriyetciegitimsen.org.tr/hur-sen-uyelerine-gurkent-hotelde-ozel-indirim/",
       "tarih": "2026-07-13T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
       "id": "auto-94fab9eb684f",
       "baslik": "Hür-Sen Konfederasyonumuz ile Hattuşa Vacation Thermal Oteller Zinciri İle %20 İndirim Anlaşması – Hürriyetçi Eğitim-Sen Üyelerine Özel",
       "kurum": "Hürriyetçi Eğitim-Sen",
-      "aciklama": "Hattuşa Vacation Thermal Oteller ile yapmış olduğumuz %20 indirim anlaşması ile Konfederasyonumuza bağlı tüm sendikalarımızın üyeleri ve birinci derece aile takımları tatil ve konaklama hizmetlerinden indirimli faydalanacaklar. Ülke genelinde toplamda 7 ayrı ilde termal tesisi bulunan Hattuşa’nın şu an aktif olan Ankara Ayaş, Hatay Erzin, Balıkesir Kazdağları ve Tekirdağ Saray termal otellerinde indirimli tatil keyfi bugün itibariyle başlamıştır. Diğer tesisler tamamlandıkça anlaşma kapsamına dahil edilecektir. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR.",
+      "aciklama": "Hattuşa Vacation Thermal Oteller ile yapmış olduğumuz %20 indirim anlaşması ile Konfederasyonumuza bağlı tüm sendikalarımızın üyeleri ve birinci derece aile takımları tatil ve konaklama hizmetlerinden indirimli faydalanacaklar. Ülke genelinde toplamda 7 ayrı ilde termal tesisi bulunan Hattuşa’nın şu an aktif olan Ankara Ayaş, Hatay Erzin, Balıkesir Kazdağları ve Tekirdağ Saray termal otellerinde indirimli tatil keyfi bugün itibariyle başlamıştır. Diğer tesisler tamamlandıkça anlaşma kapsamına dahil edilecektir. EĞİTİM-ÖĞRETİM TAZMİNATI TÜM EĞİTİM ÇALIŞANLARINA VERİLMELİDİR.",
       "link": "https://hurriyetciegitimsen.org.tr/hur-sen-konfederasyonumuz-ile-hattusa-vacation-thermal-oteller-zinciri-ile-%20-indirim-anlasmasi/",
       "tarih": "2026-07-22T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
@@ -830,7 +858,8 @@
       "link": "https://hurriyetciegitimsen.org.tr/ozel-100-yil-hastanesinde-uyelerimize-ozel-saglik-indirimi/",
       "tarih": "2026-09-12T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
@@ -841,18 +870,20 @@
       "link": "https://hurriyetciegitimsen.org.tr/konfederasyonumuz-ile-a-life-saglik-grubu-arasinda-ozel-indirim-anlasmasi-yapilmistir/",
       "tarih": "2026-09-14T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
       "id": "auto-30b05eea9433",
       "baslik": "Hür-sen Üyeleri ve Birinci Derece Yakınları İçin Özel Diş Sağlığı İndirimi Anlaşması Yapılmıştır",
       "kurum": "Hürriyetçi Eğitim-Sen",
-      "aciklama": "HÜR-SEN Konfederasyonu ile İstanbul’da yer alan Esnan Ağız ve Diş Sağlığı Merkezleri arasında yapılan anlaşma kapsamında üyelerimiz ve birinci derece yakınları tüm tedavilerde özel indirimlerden yararlanabilecektir. Skyland şubesinde %50 indirim. Diğer tüm şubelerde %45 indirim. Belirtilen indirim oranları liste fiyatları üzerinden uygulanacaktır. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR. VALİLİKLERİN OLUMSUZ HAVA KOŞULLARINDA ALDIĞI TATİL KARARLARI RAM’LARI DA KAPSAYACAK ŞEKİLDE STANDARTLAŞTIRILMALIDIR.",
+      "aciklama": "HÜR-SEN Konfederasyonu ile İstanbul’da yer alan Esnan Ağız ve Diş Sağlığı Merkezleri arasında yapılan anlaşma kapsamında üyelerimiz ve birinci derece yakınları tüm tedavilerde özel indirimlerden yararlanabilecektir. Skyland şubesinde %50 indirim. Diğer tüm şubelerde %45 indirim. Belirtilen indirim oranları liste fiyatları üzerinden uygulanacaktır. EĞİTİM-ÖĞRETİM TAZMİNATI TÜM EĞİTİM ÇALIŞANLARINA VERİLMELİDİR. PTT KARGO %25 İNDİRİM KAMPANYASI/ÜCRETSİZ MÜZEKART UYGULAMASI, TÜM MEB PERSONELİNİ KAPSAYACAK ŞEKİLDE GÜNCELLENMELİDİR. VALİLİKLERİN OLUMSUZ HAVA KOŞULLARINDA ALDIĞI TATİL KARARLARI RAM’LARI DA KAPSAYACAK ŞEKİLDE STANDARTLAŞTIRILMALIDIR.",
       "link": "https://hurriyetciegitimsen.org.tr/hur-sen-uyeleri-ve-birinci-derece-yakinlari-icin-ozel-dis-sagligi-indirimi-anlasmasi-yapilmistir/",
       "tarih": "2026-09-25T00:00:00Z",
       "etiketler": [
-        "Öğretmen"
+        "Öğretmen",
+        "Emekli"
       ]
     },
     {
