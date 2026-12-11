@@ -1,0 +1,85 @@
+{
+  "$comment": "Uygulamada gösterilmemesi için elle silinen kampanyalar. Toplayıcı bu linkleri/başlıkları bir daha eklemez ve listede varsa kaldırır. Bir kampanyayı tekrar izin vermek için buradan silin.",
+  "engellenenler": [
+    {
+      "baslik": "Kampanyasından Nasıl Faydalanabilirsiniz?",
+      "link": "https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/beko/",
+      "neden": "Hatalı başlık, süresi dolmuş (30 Kasım 2026)"
+    },
+    {
+      "baslik": "Kampanyasından Nasıl Faydalanabilirsiniz?",
+      "link": "https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/arcelik/",
+      "neden": "Hatalı başlık, süresi dolmuş (30 Kasım 2026)"
+    },
+    {
+      "baslik": "Öğretmenlere Özel Fırsatlar",
+      "link": "https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/ankara-uluslararasi-hastanesi/",
+      "neden": "Hatalı başlık"
+    },
+    {
+      "baslik": "24 Kasım Öğretmenler Günü'ne Özel Ufuk Üniversitesi Dr. Rıdvan Ege Hastanesi'nden Üyelerimize Kampanya!",
+      "link": "https://egitimgucusen.org.tr/bizden-haberler/24-kasim-ogretmenler-gunune-ozel-ufuk-universitesi-dr-ridvan-ege-hastanesinden-uyelerimize-kampanya/",
+      "neden": "Süresi dolmuş (24 Kasım)"
+    },
+    {
+      "baslik": "Eğitim Gücü Sen Üyelerine Linda Resort Hotel'de Özel Yaz Tatili Fırsatı !",
+      "link": "https://egitimgucusen.org.tr/bizden-haberler/egitim-gucu-sen-uyelerine-linda-resort-hotelde-ozel-yaz-tatili-firsati-/",
+      "neden": "Süresi dolmuş (yaz 2026)"
+    },
+    {
+      "baslik": "Özel Gazi Hastanesi İndirim Anlaşması – Birlik Sağlık-Sen Üyelerine Özel",
+      "link": "https://www.birliksagliksen.org.tr/2025/12/24/ozel-gazi-hastanesi-indirim-anlasmasi/",
+      "neden": "Açıklama boş"
+    },
+    {
+      "baslik": "Efes Optik İndirim Anlaşması – Birlik Sağlık-Sen Üyelerine Özel",
+      "link": "https://www.birliksagliksen.org.tr/2025/12/29/efes-optik-indirim-anlasmasi/",
+      "neden": "Açıklama boş"
+    },
+    {
+      "baslik": "Özel Küçük Hazineler Anaokulu İndirim Anlaşamsı – Birlik Sağlık-Sen Üyelerine Özel",
+      "link": "https://www.birliksagliksen.org.tr/2026/01/07/ozel-kucuk-hazineler-anaokulu-indirim-anlasamsi/",
+      "neden": "Açıklama boş"
+    },
+    {
+      "baslik": "Lotus’ta Bir Davet İndirim Anlaşması – Birlik Sağlık-Sen Üyelerine Özel",
+      "link": "https://www.birliksagliksen.org.tr/2026/03/15/lotusta-bir-davet-indirim-anlasmasi/",
+      "neden": "Açıklama boş"
+    },
+    {
+      "baslik": "My Kolej İndirim Anlaşması – Birlik Sağlık-Sen Üyelerine Özel",
+      "link": "https://www.birliksagliksen.org.tr/2026/03/15/my-kolej-indirim-anlasmasi/",
+      "neden": "Açıklama boş"
+    },
+    {
+      "baslik": "Özel Şanmed Hastanesi İndirim Anlaşması – Birlik Sağlık-Sen Üyelerine Özel",
+      "link": "https://www.birliksagliksen.org.tr/2026/04/26/ozel-sanmed-hastanesi-indirim-anlasmasi/",
+      "neden": "Açıklama boş"
+    },
+    {
+      "baslik": "Pink & Grey Pilates ‘den Üyelerimize İndirim",
+      "link": "https://www.birliksagliksen.org.tr/2026/07/16/pink-grey-pilates-den-uyelerimize-indirim/",
+      "neden": "Açıklama boş"
+    },
+    {
+      "baslik": "Maraş Sigara Yanık Tamiri İndirim Anlaşması – Emniyet Teşkilatı Sendikası Üyelerine Özel",
+      "link": "https://emniyet.org.tr/anlasma/maras-sigara-yanik-tamiri-indirim-anlasmasi/",
+      "neden": "Başlık-içerik uyumsuz"
+    },
+    {
+      "baslik": "Neva’s Beauty Premium Lounge İndirim Anlaşması – Emniyet Teşkilatı Sendikası Üyelerine Özel",
+      "link": "https://emniyet.org.tr/anlasma/nevas-beauty-premium-lounge-indirim-anlasmasi/",
+      "neden": "Güzellik kategorisi"
+    },
+    {
+      "baslik": "Doku Aes: Öğretmenlere Özel %50 İndirim",
+      "link": "https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/doku-aes/",
+      "neden": "Estetik kategorisi"
+    },
+    {
+      "baslik": "TSK, Emniyet ve Jandarma'ya Sarsılmaz Kampanyaları!",
+      "link": "https://www.sarsilmaz.com/tr/kampanyalar",
+      "neden": "Silah satışı, uygulamayla alakasız"
+    }
+  ]
+}

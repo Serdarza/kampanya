@@ -11,7 +11,7 @@ from pathlib import Path
 
 from .config import ConfigError, load_sources
 from .dates import now_tr
-from .engine import RunResult, SourceReport, merge, scan_all
+from .engine import Blocklist, RunResult, SourceReport, merge, scan_all
 from .fetch import Fetcher
 from .notify import LEDGER_PATH, load_ledger, record_scan, save_ledger
 from .store import dump_json, load_campaigns, load_state, record_title, save_campaigns, save_state
@@ -104,6 +104,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sources", type=Path, default=ROOT / "campaign-sources.json")
     ap.add_argument("--data", type=Path, default=ROOT / "kampanya.json")
     ap.add_argument("--state", type=Path, default=ROOT / ".collector" / "state.json")
+    ap.add_argument("--blocked", type=Path, default=ROOT / "blocked-campaigns.json", help="elle silinen kampanyalar")
     ap.add_argument("--report", type=Path, default=ROOT / "reports" / "last-run.json")
     ap.add_argument("--notifications", type=Path, default=LEDGER_PATH, help="bildirim defteri")
     ap.add_argument("--dry-run", action="store_true", default=os.environ.get("DRY_RUN", "").lower() == "true")
@@ -132,7 +133,13 @@ def main(argv: list[str] | None = None) -> int:
 
     reports = scan_all(sources, Fetcher(), workers=args.workers)
     _log_sources(reports)
-    res = merge(records, state, reports, now)
+    blocked = Blocklist()
+    if args.blocked.exists():
+        try:
+            blocked = Blocklist.from_entries(json.loads(args.blocked.read_text(encoding="utf-8")).get("engellenenler") or [])
+        except (json.JSONDecodeError, OSError, AttributeError) as e:
+            _gh("warning", f"blocked-campaigns.json okunamadı: {e}")
+    res = merge(records, state, reports, now, blocked)
 
     summary = _summary(reports, total, res, args.dry_run)
     details = _details(res)

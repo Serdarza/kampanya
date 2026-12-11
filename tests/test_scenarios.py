@@ -295,3 +295,21 @@ def test_one_failing_source_does_not_affect_others():
     assert [r.status for r in reps] == ["ok", "failed"]
     res = merge([], {"version": 1, "records": {}}, reps, NOW)
     assert len(res.added) == 1
+
+
+# Elle silinen kampanya engelleme listesinde: tekrar eklenmez, listede varsa kaldırılır.
+def test_blocked_campaign_is_not_readded():
+    from conftest import NOW
+
+    from collector.engine import Blocklist
+
+    pages = {LIST_URL: list_page("ornek-optik"), BASE + "ornek-optik/": TEACHER_OFFER}
+    rep = scan_source(make_source(), FakeFetcher(pages))
+    blocked = Blocklist.from_entries([{"link": BASE + "ornek-optik/", "baslik": "x"}])
+    res = merge([], {"version": 1, "records": {}}, [rep], NOW, blocked)
+    assert res.added == []
+    assert res.records == []
+
+    old = {"baslik": "Eski Kampanya", "aciklama": "...", "link": "https://a.example.gov.tr/eski", "tarih": "2026-01-01T00:00:00Z"}
+    res = merge([old], {"version": 1, "records": {}}, [], NOW, Blocklist.from_entries([{"baslik": "Eski Kampanya"}]))
+    assert res.records == []

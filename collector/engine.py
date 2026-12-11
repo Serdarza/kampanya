@@ -490,7 +490,34 @@ def _apply_update(rec: dict, c: Candidate) -> dict:
     return new
 
 
-def merge(records: list[dict], state: dict, reports: list[SourceReport], now: datetime) -> RunResult:
+@dataclass(frozen=True)
+class Blocklist:
+    """Elle silinen kampanyalar (blocked-campaigns.json): bir daha eklenmez."""
+
+    links: frozenset[str] = frozenset()
+    titles: frozenset[str] = frozenset()
+
+    @classmethod
+    def from_entries(cls, entries: list[dict]) -> Blocklist:
+        links = {normalize_url(str(e.get("link") or "")) for e in entries if str(e.get("link") or "").strip()}
+        titles = {fold(str(e.get("baslik") or "")) for e in entries if str(e.get("baslik") or "").strip()}
+        return cls(frozenset(links), frozenset(titles))
+
+    def blocks_record(self, rec: dict) -> bool:
+        link = record_link(rec)
+        return bool(link and normalize_url(link) in self.links) or fold(record_title(rec)) in self.titles
+
+    def blocks_candidate(self, c: Candidate) -> bool:
+        return normalize_url(c.link) in self.links or fold(build_title(c)) in self.titles
+
+
+def merge(
+    records: list[dict],
+    state: dict,
+    reports: list[SourceReport],
+    now: datetime,
+    blocked: Blocklist | None = None,
+) -> RunResult:
     records = copy.deepcopy(records)
     state = copy.deepcopy(state)
     st = state.setdefault("records", {})
@@ -498,8 +525,9 @@ def merge(records: list[dict], state: dict, reports: list[SourceReport], now: da
     touched: set[int] = set()
     stale_idx: set[int] = set()
     first_new = len(records)
+    blocked = blocked or Blocklist()
 
-    candidates = [c for rep in reports for c in rep.candidates]
+    candidates = [c for rep in reports for c in rep.candidates if not blocked.blocks_candidate(c)]
     run_links = {normalize_url(c.link) for c in candidates}
     # 1. aşama: birebir URL eşleşmeleri kayıtlarını sahiplenir; 2. aşama: kalanlar.
     exact = {id(c): find_exact(c, records) for c in candidates}
@@ -571,8 +599,19 @@ def merge(records: list[dict], state: dict, reports: list[SourceReport], now: da
     records[:] = records[first_new:][::-1] + records[:first_new]
     _dedupe_existing(res)
     _drop_excluded(res)
+    _drop_blocked(res, blocked)
     _expire(res, now)
     return res
+
+
+def _drop_blocked(res: RunResult, blocked: Blocklist) -> None:
+    keep = []
+    for rec in res.records:
+        if blocked.blocks_record(rec):
+            res.excluded_removed.append(rec)
+        else:
+            keep.append(rec)
+    res.records[:] = keep
 
 
 def _drop_excluded(res: RunResult) -> None:
