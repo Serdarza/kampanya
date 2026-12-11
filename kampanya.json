@@ -1,6 +1,19 @@
 {
   "kampanyalar": [
     {
+      "id": "manual-ibb-sahil-sosyal-tesis-cay",
+      "baslik": "Deniz Manzarasında Çay 20 TL – İBB Sosyal Tesisleri",
+      "kurum": "İstanbul Büyükşehir Belediyesi",
+      "aciklama": "İBB'nin deniz ve Boğaz kenarındaki sosyal tesisleri herkese açık ve uygun fiyatlı.\n\n☕ İBB sosyal tesis fiyatları (Temmuz 2026 tarifesi)\n• Çay: 20 TL\n• Türk kahvesi: 70 TL\n• Peynirli tost: 120 TL\n• Kahvaltı tabağı (tek kişilik): 300 TL\n\n🌊 Deniz manzaralı tesislerden bazıları\n• Paşalimanı Sosyal Tesisi – Üsküdar (Boğaz kıyısı)\n• Pembe Köşk – Emirgan Korusu (Boğaz manzarası)\n• İstinye Sosyal Tesisleri – Sarıyer (Boğaz kıyısı)\n• Cihangir Sosyal Tesisi – Beyoğlu (Boğaz panoraması)\n• Florya Sosyal Tesisleri – Bakırköy (Marmara sahili)\n• Dragos Sosyal Tesisi – Kartal (Marmara sahili)\n\nℹ️ Fiyatlar İBB'nin resmi tarifesinden alınmıştır, dönemsel olarak güncellenebilir. Güncel menü ve adresler için aşağıdaki bağlantıyı açın.",
+      "link": "https://tesislerimiz.ibb.istanbul",
+      "tarih": "2026-12-12T00:00:01Z",
+      "etiketler": [
+        "İstanbul",
+        "Sosyal Tesis",
+        "Gezi"
+      ]
+    },
+    {
       "id": "manual-ibb-ogrenci-fatura-destegi",
       "baslik": "7.500 TL Öğrenci Desteği – İBB",
       "kurum": "İstanbul Büyükşehir Belediyesi",
