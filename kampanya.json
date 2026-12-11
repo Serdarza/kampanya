@@ -1,6 +1,19 @@
 {
   "kampanyalar": [
     {
+      "id": "manual-ibb-ogrenci-fatura-destegi",
+      "baslik": "İBB'den Öğrencilere 7.500 TL Destek",
+      "kurum": "İstanbul Büyükşehir Belediyesi",
+      "aciklama": "İBB, İstanbul'da ailesinden ayrı evde kalan ihtiyaç sahibi üniversite öğrencilerine 7.500 TL fatura desteği veriyor.\n\n⏰ Son başvuru: 31 Aralık 2026\n\n👥 Kimler başvurabilir?\n• Başka şehirden İstanbul'a okumaya gelen ihtiyaç sahibi üniversite öğrencileri\n• Ailesi İstanbul'da olsa da üniversite için ailesinden ayrı evde yaşayan öğrenciler (diğer şartları sağlıyorsa)\n\n💡 Destek nasıl veriliyor?\n• Doğalgaz aboneliği olan evlerde tutar faturaya yansıtılıyor\n• Doğalgazı olmayan uygun evlere nakit ödeme yapılıyor\n\n📝 Başvuru nasıl yapılır?\n1) ogrencidestek.ibb.istanbul adresine girin\n2) Başvuru formunu doldurun\n3) Sonucu bekleyin\n\nℹ️ Destek, ihtiyaç değerlendirmesine göre hak kazanan öğrencilere veriliyor; başvuru yapmak desteği garanti etmez. Toplam 20 bin öğrenci evi hedefleniyor.\n\n👉 Başvuru için aşağıdaki bağlantıyı açın.",
+      "link": "https://ogrencidestek.ibb.istanbul",
+      "tarih": "2026-12-11T23:59:59Z",
+      "etiketler": [
+        "İstanbul",
+        "Öğrenci",
+        "Destek"
+      ]
+    },
+    {
       "id": "manual-kutuphane-haluk-dursun",
       "baslik": "ÜCRETSİZ Çorba-Çay İkramlı 7/24 Kütüphane – Haluk Dursun (Üsküdar)",
       "kurum": "Üsküdar Belediyesi",
