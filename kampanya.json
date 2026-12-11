@@ -1,12 +1,26 @@
 {
   "kampanyalar": [
     {
-      "id": "manual-istanbul-ikramli-kutuphaneler",
-      "baslik": "ÜCRETSİZ Çorba-Çay İkramlı, Gece de Açık Kütüphaneler – İstanbul",
-      "kurum": "Üsküdar Belediyesi / Beykoz Belediyesi",
-      "aciklama": "İstanbul'da ders çalışana ücretsiz ikram yapan, gece geç saatlere kadar açık iki kütüphane. İkisi de ücretsiz, rezervasyonla giriliyor.\n\n📚 1) Haluk Dursun Kütüphanesi – Üsküdar\n• 7 gün 24 saat açık, 200 kişilik\n• Her gün belirli saatlerde ücretsiz çorba, çay, kahve ve kek ikramı\n• Rezervasyon sistemiyle ücretsiz kullanım\n📍 Mimar Sinan Mah., Çavuşdere Cad. No:35 – Üsküdar Belediyesi Hizmet Binası giriş katı\n📞 0216 531 30 00 (dahili 2260)\n\n🌊 2) Yalı Kütüphanesi – Beykoz\n• Boğaz'a sıfır, 120 kişilik\n• Ücretsiz kafeterya alanında çorba, simit, çay ikramı\n• Online rezervasyonla giriş\n📍 Merkez Mah., Kelle İbrahim Cad. No:30 – Beykoz\n\nℹ️ İkram saatleri ve çalışma saatleri dönemsel değişebilir; gitmeden önce rezervasyon ve güncel saatleri belediyelerden kontrol edin.",
+      "id": "manual-kutuphane-haluk-dursun",
+      "baslik": "ÜCRETSİZ Çorba-Çay İkramlı 7/24 Kütüphane – Haluk Dursun (Üsküdar)",
+      "kurum": "Üsküdar Belediyesi",
+      "aciklama": "Üsküdar Belediyesi'nin Haluk Dursun Kütüphanesi 7 gün 24 saat açık ve tamamen ücretsiz.\n\n🍲 Her gün belirli saatlerde ücretsiz çorba, çay, kahve ve kek ikramı\n📚 200 kişilik çalışma alanı\n📝 Rezervasyon sistemiyle giriş\n\n📍 Mimar Sinan Mah., Çavuşdere Cad. No:35 – Üsküdar Belediyesi Hizmet Binası giriş katı\n📞 0216 531 30 00 (dahili 2260)\n\n👉 Rezervasyon ve güncel bilgi için aşağıdaki bağlantıyı açın.\n\nℹ️ İkram ve çalışma saatleri dönemsel değişebilir; gitmeden önce güncel bilgileri kontrol edin.",
       "link": "https://www.uskudar.bel.tr/tr/main/pages/haluk-dursun-kutuphanesi/603",
       "tarih": "2026-12-11T23:59:59Z",
+      "etiketler": [
+        "İstanbul",
+        "Ücretsiz",
+        "Kütüphane",
+        "Öğrenci"
+      ]
+    },
+    {
+      "id": "manual-kutuphane-beykoz-yali",
+      "baslik": "ÜCRETSİZ Çorba-Çay İkramlı 7/24 Kütüphane – Yalı Kütüphanesi (Beykoz)",
+      "kurum": "Beykoz Belediyesi",
+      "aciklama": "Beykoz Belediyesi'nin Boğaz'a sıfır Yalı Kütüphanesi haftanın 7 günü 24 saat açık.\n\n🌊 Boğaz manzaralı 120 kişilik çalışma alanı\n🍲 Ücretsiz kafeterya alanında çorba, simit, çay ikramı\n\n📝 Nasıl giderim?\n1) Üyelik: e-Devlet üzerinden veya kütüphane danışmasından\n2) Rezervasyon: kutuphane.beykoz.bel.tr veya Cep Kütüphanem uygulaması\n3) Rezervasyon saatinden itibaren 15 dakika içinde giriş yapın\n\n📍 Merkez Mah., Kelle İbrahim Cad. No:30 – Beykoz\n\n👉 Rezervasyon için aşağıdaki bağlantıyı açın.\n\nℹ️ İkram ve çalışma saatleri dönemsel değişebilir; gitmeden önce güncel bilgileri kontrol edin.",
+      "link": "https://kutuphane.beykoz.bel.tr",
+      "tarih": "2026-12-11T23:59:58Z",
       "etiketler": [
         "İstanbul",
         "Ücretsiz",
