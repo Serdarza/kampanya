@@ -1,6 +1,20 @@
 {
   "kampanyalar": [
     {
+      "id": "manual-istanbul-ikramli-kutuphaneler",
+      "baslik": "ÜCRETSİZ Çorba-Çay İkramlı, Gece de Açık Kütüphaneler – İstanbul",
+      "kurum": "Üsküdar Belediyesi / Beykoz Belediyesi",
+      "aciklama": "İstanbul'da ders çalışana ücretsiz ikram yapan, gece geç saatlere kadar açık iki kütüphane. İkisi de ücretsiz, rezervasyonla giriliyor.\n\n📚 1) Haluk Dursun Kütüphanesi – Üsküdar\n• 7 gün 24 saat açık, 200 kişilik\n• Her gün belirli saatlerde ücretsiz çorba, çay, kahve ve kek ikramı\n• Rezervasyon sistemiyle ücretsiz kullanım\n📍 Mimar Sinan Mah., Çavuşdere Cad. No:35 – Üsküdar Belediyesi Hizmet Binası giriş katı\n📞 0216 531 30 00 (dahili 2260)\n\n🌊 2) Yalı Kütüphanesi – Beykoz\n• Boğaz'a sıfır, 120 kişilik\n• Ücretsiz kafeterya alanında çorba, simit, çay ikramı\n• Online rezervasyonla giriş\n📍 Merkez Mah., Kelle İbrahim Cad. No:30 – Beykoz\n\nℹ️ İkram saatleri ve çalışma saatleri dönemsel değişebilir; gitmeden önce rezervasyon ve güncel saatleri belediyelerden kontrol edin.",
+      "link": "https://www.uskudar.bel.tr/tr/main/pages/haluk-dursun-kutuphanesi/603",
+      "tarih": "2026-12-11T23:59:59Z",
+      "etiketler": [
+        "İstanbul",
+        "Ücretsiz",
+        "Kütüphane",
+        "Öğrenci"
+      ]
+    },
+    {
       "id": "auto-853531d3e087",
       "baslik": "Eğitim Gücü Sen Üyelerine Özel Mayagöz İle İndirim Anlaşması",
       "kurum": "Eğitim Gücü Sen",
