@@ -22,13 +22,6 @@
       "end": null,
       "firstSeen": "2026-10-28"
     },
-    "id:auto-07607c629785": {
-      "source": "birliksagliksen-anlasmali-kurumlar",
-      "fingerprint": "5a2824ad4ccb96ca",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-082d91ba19e2": {
       "source": "meb-ogretmeniz",
       "fingerprint": "692410dcce7f9fef",
@@ -78,13 +71,6 @@
       "end": "2027-06-01T23:59:59+03:00",
       "firstSeen": "2026-09-27"
     },
-    "id:auto-17097c6f1cef": {
-      "source": "emniyet-sendikasi-anlasmalar",
-      "fingerprint": "78cc605b67f4cee4",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-199e16873a26": {
       "source": "meb-ogretmeniz",
       "fingerprint": "90e9bbb3a0ebea60",
@@ -105,13 +91,6 @@
       "start": null,
       "end": null,
       "firstSeen": "2026-10-22"
-    },
-    "id:auto-203a18eb5828": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "9b41585ab7dcb700",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-11-01"
     },
     "id:auto-20ed57c0b4a2": {
       "source": "kamusen-konfederasyon-anlasmalari",
@@ -155,13 +134,6 @@
       "end": null,
       "firstSeen": "2026-09-27"
     },
-    "id:auto-2cef3840ce50": {
-      "source": "birliksagliksen-anlasmali-kurumlar",
-      "fingerprint": "d0fd83e6e27a0c41",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-2e25829cfcc0": {
       "source": "kamusen-konfederasyon-anlasmalari",
       "fingerprint": "478a56dcc8b177d9",
@@ -185,7 +157,7 @@
     },
     "id:auto-30b05eea9433": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "460b25d44cfa2101",
+      "fingerprint": "6a618c5c523c5f61",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -227,7 +199,7 @@
     },
     "id:auto-3445e6da6aa0": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "88e2f2d9e0ea5f13",
+      "fingerprint": "2533371c0621543f",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -323,13 +295,6 @@
       "end": null,
       "firstSeen": "2026-09-27"
     },
-    "id:auto-555a7d8aa406": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "e050c445668d585d",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-11-01"
-    },
     "id:auto-5b31102c8c0f": {
       "source": "emniyet-sendikasi-anlasmalar",
       "fingerprint": "74ea027ee256488c",
@@ -379,23 +344,9 @@
       "end": null,
       "firstSeen": "2026-09-27"
     },
-    "id:auto-60667f8b48a1": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "98b0435e0872c2d9",
-      "start": null,
-      "end": "2027-03-01T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-63d50c2644b5": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "49a6cc2bb1327a7f",
-      "start": null,
-      "end": "2027-09-30T23:59:59+03:00",
-      "firstSeen": "2026-10-31"
-    },
     "id:auto-644abf056a4c": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "4b86990962f05097",
+      "fingerprint": "6b57b82d397d3577",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -410,13 +361,6 @@
     "id:auto-678c83b5ceaa": {
       "source": "egitimgucusen-kurumsal-anlasmalar",
       "fingerprint": "67f3750dce154780",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-6a66804b3db1": {
-      "source": "birliksagliksen-anlasmali-kurumlar",
-      "fingerprint": "0dac7c28494a5440",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -493,7 +437,7 @@
     },
     "id:auto-8806ee430ea0": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "c8bc5c3654132bef",
+      "fingerprint": "ac951ba2455fff33",
       "start": null,
       "end": null,
       "firstSeen": "2026-11-09"
@@ -542,14 +486,7 @@
     },
     "id:auto-94fab9eb684f": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "d69489c8850a819a",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-951653903155": {
-      "source": "birliksagliksen-anlasmali-kurumlar",
-      "fingerprint": "ff6a0e8f8ee3ea52",
+      "fingerprint": "e9cc8e5b32907d70",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -563,7 +500,7 @@
     },
     "id:auto-97c10a2da593": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "64da44470d6e828b",
+      "fingerprint": "33276b2ad4b1fcd9",
       "start": "2026-07-01T00:00:00+03:00",
       "end": "2026-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
@@ -589,20 +526,6 @@
       "end": "2027-07-04T23:59:59+03:00",
       "firstSeen": "2026-09-27"
     },
-    "id:auto-a1f11ca236a2": {
-      "source": "egitimgucusen-kurumsal-anlasmalar",
-      "fingerprint": "bde433bc0812978d",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-a21e62365a6d": {
-      "source": "birliksagliksen-anlasmali-kurumlar",
-      "fingerprint": "b7d9ef6c25d4623f",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-a39468da5698": {
       "source": "kamusen-konfederasyon-anlasmalari",
       "fingerprint": "d53b7237ec59c119",
@@ -612,7 +535,7 @@
     },
     "id:auto-a49c7aab0840": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "d61c13a86105670c",
+      "fingerprint": "0f39c3c139483bb8",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -665,13 +588,6 @@
       "start": null,
       "end": null,
       "firstSeen": "2026-09-29"
-    },
-    "id:auto-abdf2da6d6b1": {
-      "source": "egitimgucusen-kurumsal-anlasmalar",
-      "fingerprint": "b79a8a273e0fa614",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
     },
     "id:auto-ad842d5e51a5": {
       "source": "emniyet-sendikasi-anlasmalar",
@@ -773,7 +689,7 @@
     },
     "id:auto-cc910b5e0c2c": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "a15bec7c4653f983",
+      "fingerprint": "92ce96d7cd6bd6a4",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -781,27 +697,6 @@
     "id:auto-cd0fca2f178b": {
       "source": "turkegitimsen-kampanyalar",
       "fingerprint": "2bec2960606c7d39",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-cec3a4c24bfd": {
-      "source": "emniyet-sendikasi-anlasmalar",
-      "fingerprint": "92448b9f954e3804",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-cee9f3111142": {
-      "source": "birliksagliksen-anlasmali-kurumlar",
-      "fingerprint": "8d7134cb7ccecd57",
-      "start": null,
-      "end": null,
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-cf5d5178cb9a": {
-      "source": "birliksagliksen-anlasmali-kurumlar",
-      "fingerprint": "45f72dc941e82f42",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -906,7 +801,7 @@
     },
     "id:auto-f6e0392cbdb5": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "b61d99f3b5da5277",
+      "fingerprint": "db453e4baa262ece",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"

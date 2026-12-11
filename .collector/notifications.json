@@ -712,6 +712,18 @@
       "sentAt": null,
       "failureReason": null,
       "attempts": 0
+    },
+    {
+      "scanId": "20261211-3f5bea6e",
+      "scanDate": "2026-12-11",
+      "scannedAt": "2026-12-11T23:28:15.913553+03:00",
+      "newCount": 0,
+      "campaignIds": [],
+      "status": "no_new",
+      "notificationId": null,
+      "sentAt": null,
+      "failureReason": null,
+      "attempts": 0
     }
   ]
 }
