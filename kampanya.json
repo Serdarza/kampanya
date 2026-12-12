@@ -1,6 +1,19 @@
 {
   "kampanyalar": [
     {
+      "id": "manual-sgk-uskudar-iglo",
+      "baslik": "Boğaz'a Sıfır İglo, %33 İndirimli – SGK Üsküdar Sosyal Tesisi",
+      "kurum": "Sosyal Güvenlik Kurumu",
+      "aciklama": "Üsküdar Paşalimanı'ndaki SGK Üsküdar Sosyal Tesisi'nde Boğaz'a sıfır, ısıtmalı iglo localarda kahvaltı ve yemek keyfi.\n\n🔥 İgloyu ücretsiz kullanmanın yolu\n• 4 kişi ve üzeri gruplarda iglo ücreti alınmıyor, sadece siparişinizi ödüyorsunuz\n• 3 kişi: 500 TL iglo ücreti\n• 2 kişi: 1.000 TL iglo ücreti\n• İglo kullanım süresi 2 saat\n• İgloda kişi başı en az bir ana yemek siparişi istenebiliyor\n\n☕ Menü fiyatları (kamu çalışanı / sivil)\n• Kahvaltı tabağı: 330 TL / 495 TL\n• Çay: 20 TL / 30 TL\n• Türk kahvesi: 55 TL / 82 TL\n• Kamu çalışanlarına %33 indirim (kurum kimlik kartı yanınızda olmalı, e-Devlet görüntüsü kabul edilmeyebilir)\n\n📝 Rezervasyon\n• WhatsApp: 0501 794 36 00 (aşağıdaki butona dokunarak doğrudan yazabilirsiniz)\n• Telefon: 0216 343 03 08 (dahili 224–226)\n• İglo için rezervasyon şart\n\n📍 Adres: Sultantepe Mah., Paşalimanı Cad. No:19, Üsküdar (Üsküdar vapur iskelesinin yanı)\n🚇 Marmaray ve metroya yürüme mesafesinde, ücretsiz otopark var\n🕘 Her gün 09.00–22.00\n\nℹ️ Fiyatlar ve koşullar ziyaretçi paylaşımlarından derlenmiştir, değişebilir. Rezervasyon sırasında güncel bilgiyi teyit edin.",
+      "link": "https://wa.me/905017943600",
+      "tarih": "2026-12-12T10:30:00Z",
+      "etiketler": [
+        "İstanbul",
+        "Sosyal Tesis",
+        "Kamu Personeli"
+      ]
+    },
+    {
       "id": "manual-ibb-sahil-sosyal-tesis-cay",
       "baslik": "Boğaz Manzarasında Kahvaltı 300 TL – İBB Sosyal Tesisleri",
       "kurum": "İstanbul Büyükşehir Belediyesi",
