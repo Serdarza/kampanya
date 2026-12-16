@@ -36,13 +36,6 @@
       "end": null,
       "firstSeen": "2026-09-27"
     },
-    "id:auto-0b0c39086141": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "d747dc5dc3740cec",
-      "start": null,
-      "end": "2026-12-15T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-0f7877e73aa3": {
       "source": "meb-ogretmeniz",
       "fingerprint": "6dc4a8182b36be4b",
@@ -157,7 +150,7 @@
     },
     "id:auto-30b05eea9433": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "6a618c5c523c5f61",
+      "fingerprint": "2e6f621db01861fd",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -199,7 +192,7 @@
     },
     "id:auto-3445e6da6aa0": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "2533371c0621543f",
+      "fingerprint": "6756a9dddcce3b2c",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -486,7 +479,7 @@
     },
     "id:auto-94fab9eb684f": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "e9cc8e5b32907d70",
+      "fingerprint": "e289a000d5d0c901",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -500,7 +493,7 @@
     },
     "id:auto-97c10a2da593": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "33276b2ad4b1fcd9",
+      "fingerprint": "104144089b21de85",
       "start": "2026-07-01T00:00:00+03:00",
       "end": "2026-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
@@ -535,7 +528,7 @@
     },
     "id:auto-a49c7aab0840": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "0f39c3c139483bb8",
+      "fingerprint": "502752d606aa9629",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -801,7 +794,7 @@
     },
     "id:auto-f6e0392cbdb5": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "db453e4baa262ece",
+      "fingerprint": "d860dc6f2a8912a4",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
