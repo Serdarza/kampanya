@@ -199,7 +199,7 @@
     },
     "id:auto-3d18fda775db": {
       "source": "enterprise-saglik",
-      "fingerprint": "9d80b8b476a67909",
+      "fingerprint": "d3a1c673d4df8dc3",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -871,7 +871,7 @@
     },
     "url:https://enterprise.com.tr/kampanyalar/polis-tsk-calisan-indirimi": {
       "source": "enterprise-polis-tsk",
-      "fingerprint": "925cb91c1020e627",
+      "fingerprint": "2a86c2dfc1f5c4e6",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"

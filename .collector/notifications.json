@@ -36,18 +36,6 @@
   ],
   "scans": [
     {
-      "scanId": "20261029-90cab0dc",
-      "scanDate": "2026-10-29",
-      "scannedAt": "2026-10-29T13:42:37.506317+03:00",
-      "newCount": 0,
-      "campaignIds": [],
-      "status": "no_new",
-      "notificationId": null,
-      "sentAt": null,
-      "failureReason": null,
-      "attempts": 0
-    },
-    {
       "scanId": "20261030-faf40ae2",
       "scanDate": "2026-10-30",
       "scannedAt": "2026-10-30T13:42:42.756869+03:00",
@@ -782,6 +770,18 @@
       "scanId": "20261228-13e7599b",
       "scanDate": "2026-12-28",
       "scannedAt": "2026-12-28T15:48:39.263905+03:00",
+      "newCount": 0,
+      "campaignIds": [],
+      "status": "no_new",
+      "notificationId": null,
+      "sentAt": null,
+      "failureReason": null,
+      "attempts": 0
+    },
+    {
+      "scanId": "20261229-074eed21",
+      "scanDate": "2026-12-29",
+      "scannedAt": "2026-12-29T15:00:00.171615+03:00",
       "newCount": 0,
       "campaignIds": [],
       "status": "no_new",
