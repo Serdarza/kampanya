@@ -150,7 +150,7 @@
     },
     "id:auto-30b05eea9433": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "88f2149c02e933b6",
+      "fingerprint": "cccff4334ab71e2b",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -358,6 +358,13 @@
       "end": null,
       "firstSeen": "2026-09-29"
     },
+    "id:auto-6757d9b235a8": {
+      "source": "egitimgucusen-kurumsal-anlasmalar",
+      "fingerprint": "f07ee59274bda6c3",
+      "start": null,
+      "end": null,
+      "firstSeen": "2026-12-30"
+    },
     "id:auto-678c83b5ceaa": {
       "source": "egitimgucusen-kurumsal-anlasmalar",
       "fingerprint": "67f3750dce154780",
@@ -486,7 +493,7 @@
     },
     "id:auto-94fab9eb684f": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "7016b24b709b686f",
+      "fingerprint": "bd983e32616ad782",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -500,7 +507,7 @@
     },
     "id:auto-97c10a2da593": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "d1dcb7740b79fd87",
+      "fingerprint": "3d9d15b7f181268c",
       "start": "2026-07-01T00:00:00+03:00",
       "end": "2026-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
@@ -535,7 +542,7 @@
     },
     "id:auto-a49c7aab0840": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "76ade0229e466a9e",
+      "fingerprint": "cc898f274c7350de",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
@@ -815,7 +822,7 @@
     },
     "id:auto-f6e0392cbdb5": {
       "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "7dfc16daf53d71d7",
+      "fingerprint": "b433d9dc98f0e623",
       "start": null,
       "end": null,
       "firstSeen": "2026-09-27"
