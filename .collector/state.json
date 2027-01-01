@@ -22,13 +22,6 @@
       "end": null,
       "firstSeen": "2026-10-28"
     },
-    "id:auto-082d91ba19e2": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "692410dcce7f9fef",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-0931ea89180f": {
       "source": "egitimgucusen-kurumsal-anlasmalar",
       "fingerprint": "80d7453eeb60a25a",
@@ -62,13 +55,6 @@
       "fingerprint": "87c784a1b3ef283f",
       "start": null,
       "end": "2027-06-01T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-199e16873a26": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "90e9bbb3a0ebea60",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
     },
     "id:auto-1cff268f80c0": {
@@ -216,13 +202,6 @@
       "fingerprint": "08e090bc0e1245ba",
       "start": null,
       "end": "2027-06-10T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-41e1e7561408": {
-      "source": "egitimgucusen-kurumsal-anlasmalar",
-      "fingerprint": "99337ba3f340b210",
-      "start": "2026-06-25T00:00:00+03:00",
-      "end": "2026-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
     },
     "id:auto-45c72a1a35dc": {
@@ -388,9 +367,9 @@
     },
     "id:auto-7404b2d33aa0": {
       "source": "garenta-saglik",
-      "fingerprint": "155bc5f2456cf81d",
+      "fingerprint": "84cce7c0b534fc37",
       "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
+      "end": null,
       "firstSeen": "2026-09-27"
     },
     "id:auto-76016819b36e": {
@@ -503,13 +482,6 @@
       "fingerprint": "8b33c353ee8a1233",
       "start": null,
       "end": null,
-      "firstSeen": "2026-09-27"
-    },
-    "id:auto-97c10a2da593": {
-      "source": "hurriyetciegitimsen-kampanyalar",
-      "fingerprint": "3d9d15b7f181268c",
-      "start": "2026-07-01T00:00:00+03:00",
-      "end": "2026-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
     },
     "id:auto-9987fe18b1a5": {
@@ -680,13 +652,6 @@
       "end": "2027-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
     },
-    "id:auto-bf2cf1c35b01": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "4404f36886f4d78a",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-c3f64297b465": {
       "source": "turkegitimsen-kampanyalar",
       "fingerprint": "4e9bf5f381231ea7",
@@ -736,13 +701,6 @@
       "end": "2027-01-03T23:59:59+03:00",
       "firstSeen": "2026-12-17"
     },
-    "id:auto-db025f126897": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "bd31a8837f2cd45f",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-db2ac1cc4b1d": {
       "source": "turkegitimsen-kampanyalar",
       "fingerprint": "b697035dfb433bc5",
@@ -759,9 +717,9 @@
     },
     "id:auto-ded06761a3bc": {
       "source": "garenta-ibb",
-      "fingerprint": "408c373a7f8ad99c",
+      "fingerprint": "f518056a94a80009",
       "start": null,
-      "end": "2027-12-31T23:59:59+03:00",
+      "end": null,
       "firstSeen": "2026-09-27"
     },
     "id:auto-e01cf61f63fb": {
@@ -792,26 +750,12 @@
       "end": null,
       "firstSeen": "2026-09-27"
     },
-    "id:auto-e4921af8f3f4": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "dc3cba6c1eb66f32",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
     "id:auto-e5fbd10f37a5": {
       "source": "emniyet-sendikasi-anlasmalar",
       "fingerprint": "eaeef21585f49d21",
       "start": null,
       "end": null,
       "firstSeen": "2026-11-27"
-    },
-    "id:auto-ea79143f84d2": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "677751c36b541153",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
     },
     "id:auto-f0add323b1f5": {
       "source": "meb-ogretmeniz",
@@ -890,13 +834,6 @@
       "end": null,
       "firstSeen": "2026-09-27"
     },
-    "url:https://msb.gov.tr/personel/icerik/1ceed6cebcda406bb4fbca1bb35c2d76": {
-      "source": "msb-kurumsal-indirim",
-      "fingerprint": "8861474da34f0c82",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
     "url:https://msb.gov.tr/personel/icerik/47628f41038f498e9edf995a376bdc07": {
       "source": "msb-kurumsal-indirim",
       "fingerprint": "7f716030957d5f74",
@@ -904,39 +841,11 @@
       "end": null,
       "firstSeen": "2026-10-16"
     },
-    "url:https://msb.gov.tr/personel/icerik/a6a265c64aae43aebf8905e8ebf7dc4d": {
-      "source": "msb-kurumsal-indirim",
-      "fingerprint": "9e9398871f93a8aa",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
-    "url:https://msb.gov.tr/personel/icerik/d0ba514a9e0945b5b5d627e196b8e22e": {
-      "source": "msb-kurumsal-indirim",
-      "fingerprint": "235d287da3ed448e",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
-    "url:https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/ds-damat": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "287b0c8f044678cd",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
     "url:https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/gatases-isitme-cihazlari-merkezi": {
       "source": "meb-ogretmeniz",
       "fingerprint": "f4620ba24067f2b4",
       "start": null,
       "end": "2027-03-09T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
-    "url:https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/kigili": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "7b957aa6cae6ab2c",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
     },
     "url:https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/kocak-optik-lens": {
@@ -958,13 +867,6 @@
       "fingerprint": "f279d50522f5adbc",
       "start": null,
       "end": "2027-08-20T23:59:59+03:00",
-      "firstSeen": "2026-09-27"
-    },
-    "url:https://ogretmeniz.meb.gov.tr/kampanyalar-listesi/yolcu360": {
-      "source": "meb-ogretmeniz",
-      "fingerprint": "5b0d0704071e73c4",
-      "start": null,
-      "end": "2026-12-31T23:59:59+03:00",
       "firstSeen": "2026-09-27"
     },
     "url:https://ogretmeniz.meb.gov.tr/sayfalar/kampanyalar": {
