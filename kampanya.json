@@ -1,6 +1,18 @@
 {
   "kampanyalar": [
     {
+      "id": "auto-5817a70fdab9",
+      "baslik": "Yolcu360 Araç Kiralama: Öğretmenlere Özel %15 İndirim",
+      "kurum": "Yolcu360",
+      "aciklama": "Yolcu360’tan Milli Eğitim Bakanlığına bağlı Öğretmenlere ve Personeline Özel Yurt İçinde ve Yurt DIşında %15 İndirim Fırsatı! Kampanyadan Nasıl Yararlanabilirsiniz? Milli Eğitim Bakanlığına bağlı Öğretmenlere ve Çalışanlarına özeldir. Ayrıca 0850 360 5 360 Yolcu360 Misafir Merkezini arayıp Yolcu360 indirimli fiyatlardan kiralama işleminizi yapabilirsiniz. Kampanya yurt içi ve yurt dışı kiralamalarda geçerlidir. İndirim 1-29 gün arası kiralamalarda geçerlidir. Aylık ve uzun dönem kiralamaları kapsamamaktadır. İndirim fiyatları, günlük net araç kiralama fiyatları üzerinden indirimli olarak hesaplanır.",
+      "link": "https://yolcu360.com/kampanya/milliegitim-bakanligi",
+      "tarih": "2027-01-02T00:00:00Z",
+      "etiketler": [
+        "Öğretmen",
+        "Ulaşım"
+      ]
+    },
+    {
       "id": "auto-6757d9b235a8",
       "baslik": "Üyelerimize Özel Jakamen İle İndirim Protokolü İmzaladık!",
       "kurum": "Eğitim Gücü Sen",
